@@ -86,7 +86,7 @@ The extension prompts for `APIFY_TOKEN` on install and launches the server with 
 
 ## Tools (15)
 
-- `npi_provider_lists`
+- `npi_provider_lists`: NPI Registry providers by specialty, state, city, ZIP or a batch of NPI numbers
 - `podcast_leads_finder`
 - `local_business_leads`
 - `company_hiring_signals`
