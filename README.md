@@ -1,5 +1,7 @@
 # Panda Leads Tools
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pandadad0214-panda-leads-tools-c83c30e7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pandadad0214-panda-leads-tools-c83c30e7)
+
 <!-- mcp-name: io.github.pandadad0214/panda-leads-tools -->
 
 Give Claude, Cursor or any MCP client 15 public lead-generation tools: local businesses, healthcare providers, podcasts, hiring signals, company enrichment and team pages, new Florida, Texas, New York and Colorado businesses, French companies, permits, carriers, nonprofits and H-1B sponsors. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (40 tools in four focused servers).
