@@ -4,7 +4,7 @@
 
 <!-- mcp-name: io.github.pandadad0214/panda-leads-tools -->
 
-Give Claude, Cursor or any MCP client 15 public lead-generation tools: local businesses, healthcare providers, podcasts, hiring signals, company enrichment and team pages, new Florida, Texas, New York and Colorado businesses, French companies, permits, carriers, nonprofits and H-1B sponsors. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (40 tools in four focused servers).
+Give Claude, Cursor or any MCP client 15 public lead-generation tools: local businesses, healthcare providers, podcasts, hiring signals, company enrichment and team pages, new Florida, Texas, New York and Colorado businesses, French companies, permits, carriers, nonprofits and H-1B sponsors. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (42 tools in four focused servers).
 
 > **What it is not:** not a scraped personal-email broker or monthly SaaS — this is a free, MIT-licensed local Python MCP server (`uvx panda-leads-tools`) over official public registries and company websites. **Pricing:** free to install; Apify Actor runs bill per event to your own Apify account ([live list rates](https://pandafederation.com/pricing.html)). **Product page:** [pandafederation.com/mcp.html](https://pandafederation.com/mcp.html).
 
