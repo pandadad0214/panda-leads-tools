@@ -4,7 +4,7 @@
 
 <!-- mcp-name: io.github.pandadad0214/panda-leads-tools -->
 
-Give Claude, Cursor or any MCP client 15 public lead-generation tools: local businesses, healthcare providers, podcasts, hiring signals, company enrichment and team pages, new Florida, Texas, New York and Colorado businesses, French companies, permits, carriers, nonprofits and H-1B sponsors. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (42 tools in four focused servers).
+Give Claude, Cursor or any MCP client 16 public lead-generation and dataset cleanup tools: local businesses, healthcare providers, podcasts, hiring signals, company enrichment and team pages, new Florida, Texas, New York and Colorado businesses, French companies, permits, carriers, nonprofits and H-1B sponsors. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (48 tools in four focused servers).
 
 > **What it is not:** not a scraped personal-email broker or monthly SaaS — this is a free, MIT-licensed local Python MCP server (`uvx panda-leads-tools`) over official public registries and company websites. **Pricing:** free to install; Apify Actor runs bill per event to your own Apify account ([live list rates](https://pandafederation.com/pricing.html)). **Product page:** [pandafederation.com/mcp.html](https://pandafederation.com/mcp.html).
 
@@ -49,7 +49,7 @@ uvx panda-leads-tools
 | Do not use when | You need LinkedIn, logged-in or paywalled data, scholarly sources (use `panda-research-tools`), federal funding (`panda-public-funding-tools`) or security audits (`panda-web-security-tools`). |
 | Install | `uvx panda-leads-tools` (stdio, Python 3.11+) |
 | Auth | `APIFY_TOKEN` env var; runs bill to that Apify account. |
-| Tools | 15, listed under [Tools](#tools-15) |
+| Tools | 16, listed under [Tools](#tools-16) |
 | Outputs | JSON rows plus a one-line `summary` / `agentSummary`; Excel/CSV files on the Apify run. |
 | Side effects and cost | Starts Apify runs; pay per result; empty runs are not charged per result; `run_max_charge_usd` caps each call. Read-only toward third-party sites. |
 
@@ -88,7 +88,7 @@ gemini extensions install https://github.com/pandadad0214/panda-leads-tools
 
 The extension prompts for `APIFY_TOKEN` on install and launches the server with `uvx panda-leads-tools`. Gallery listing is automatic once this public repo carries the `gemini-cli-extension` topic and a root `gemini-extension.json` (crawled daily).
 
-## Tools (15)
+## Tools (16)
 
 - `npi_provider_lists`: NPI Registry providers by specialty, state, city, ZIP or a batch of NPI numbers
 - `podcast_leads_finder`
@@ -105,6 +105,7 @@ The extension prompts for `APIFY_TOKEN` on install and launches the server with 
 - `h1b_lca_sponsor_leads`
 - `colorado_new_business_leads`
 - `france_company_leads`
+- `dataset_merge_dedupe`: merge, deduplicate and normalize Apify Datasets, JSON, JSONL or CSV URLs or inline arrays
 
 Each tool runs one Apify Actor on your account. Empty runs are not charged per result; every call is capped by `run_max_charge_usd`. Full schemas and prices: [umbrella README](https://github.com/pandadad0214/panda-federation-tools#domain-tool-lists).
 
