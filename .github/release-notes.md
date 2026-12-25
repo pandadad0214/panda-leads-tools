@@ -8,7 +8,7 @@ uvx panda-leads-tools@{{VERSION}}
 - Official MCP Registry name: `io.github.pandadad0214/panda-leads-tools`.
 
 ### Changed
-- Syncs the leads domain with panda-federation-tools 1.8.0 (40 tools across four focused servers). Still 15 tools after a rebalance: adds `colorado_new_business_leads` and `france_company_leads`; `topic_trends_tracker` moves to `panda-research-tools` and `eu_ted_tenders` moves to `panda-public-funding-tools`.
+- Syncs the leads domain with panda-federation-tools 1.9.3 (48 tools across four focused servers). This server has 16 tools, including `dataset_merge_dedupe`.
 - Requires `panda-federation-tools>=1.8.0,<2`.
 
 Full docs: [README](https://github.com/pandadad0214/panda-leads-tools#readme).

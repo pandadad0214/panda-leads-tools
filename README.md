@@ -44,7 +44,7 @@ uvx panda-leads-tools
 
 | Field | Value |
 | --- | --- |
-| Purpose | Focused MCP server with 15 public lead-generation tools: local businesses, healthcare providers, podcasts, hiring signals, company enrichment and team pages, new Florida, Texas, New York and Colorado businesses, French companies, permits, carriers, nonprofits and H-1B sponsors. |
+| Purpose | Focused MCP server with 16 public lead-generation tools: local businesses, healthcare providers, podcasts, hiring signals, company enrichment and team pages, new Florida, Texas, New York and Colorado businesses, French companies, permits, carriers, nonprofits and H-1B sponsors. |
 | Use when | A task needs a prospect or account list built from official or open public data (registries, open maps, public job boards, company websites). |
 | Do not use when | You need LinkedIn, logged-in or paywalled data, scholarly sources (use `panda-research-tools`), federal funding (`panda-public-funding-tools`) or security audits (`panda-web-security-tools`). |
 | Install | `uvx panda-leads-tools` (stdio, Python 3.11+) |
