@@ -1,6 +1,6 @@
 {
   "name": "panda-leads-tools",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Public leads & cleanup MCP tools: NPI, local, hiring, trucking, IRS, permits, new firms, France, dataset merge/dedupe (16 tools).",
   "contextFileName": "GEMINI.md",
   "settings": [

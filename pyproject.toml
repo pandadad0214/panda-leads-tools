@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "panda-leads-tools"
-version = "0.2.2"
+version = "0.2.3"
 description = "Panda Leads Tools (16 tools): NPI providers, podcasts, local businesses, hiring signals, website enrichment, teams, trucking, IRS nonprofits, permits, FL/TX/NY/CO new firms, H-1B sponsors, French companies and dataset merge/dedupe."
 readme = "README.md"
 license = "MIT"
@@ -27,7 +27,7 @@ dependencies = [
 ]
 
 [project.urls]
-"Website" = "https://pandafederation.com/mcp.html"
+"Website" = "https://pandafederation.com/mcp/panda-leads-tools/"
 Homepage = "https://github.com/pandadad0214/panda-leads-tools"
 Source = "https://github.com/pandadad0214/panda-leads-tools"
 "Umbrella index" = "https://github.com/pandadad0214/panda-federation-tools"
