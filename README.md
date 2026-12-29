@@ -1,5 +1,7 @@
 # Panda Leads Tools
 
+[![pandadad0214/panda-leads-tools MCP server](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools/badges/score.svg)](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools)
+
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pandadad0214-panda-leads-tools-c83c30e7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pandadad0214-panda-leads-tools-c83c30e7)
 
 <!-- mcp-name: io.github.pandadad0214/panda-leads-tools -->
