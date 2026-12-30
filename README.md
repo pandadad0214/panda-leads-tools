@@ -55,6 +55,12 @@ uvx panda-leads-tools
 | Outputs | JSON rows plus a one-line `summary` / `agentSummary`; Excel/CSV files on the Apify run. |
 | Side effects and cost | Starts Apify runs; pay per result; empty runs are not charged per result; `run_max_charge_usd` caps each call. Read-only toward third-party sites. |
 
+## Start-of-year checklist workflow
+
+To build a first-quarter prospect list, collect a small sample from `building_permit_leads`, `colorado_new_business_leads`, or `nonprofit_leads_irs`, deduplicate it with `dataset_merge_dedupe`, then enrich only the selected companies with `company_website_enricher`. Review inferred emails and missing fields before contacting anyone.
+
+Start with one to three items and set `run_max_charge_usd` on each call.
+
 ## Other ways to install
 
 From the umbrella package (same tools):
